@@ -1,0 +1,148 @@
+# 姿态词库：只收全身整体姿态本身（站、坐、跪蹲、卧、依靠、行走、跳跃、舞蹈伸展、战斗、日常动作）。
+# 不收服装、发型、表情情绪、身材、光线与场景；动作离不开的支撑物（墙、椅、栏杆等）可写。
+# 不收裸露与性暗示内容。英文为可直接拼进 prompt 的小写短语，不含逗号。
+
+@class=posture
+
+[站姿]
+standing upright                   | 笔直站立
+standing with weight on one leg    | 单腿承重站姿 | @note=重心偏一侧更自然
+standing in contrapposto pose      | 对立式站姿 | @note=经典雕塑站法
+standing with hands behind the back | 双手背后站立
+standing at ease with feet apart   | 稍息站姿
+standing with hands on hips        | 双手叉腰站
+standing with arms crossed         | 抱臂站立
+standing with slouched shoulders   | 含胸站立
+standing with legs crossed         | 交叉腿站立
+model runway standing pose         | 模特站姿
+standing with hands clasped in front | 双手交握身前
+standing sideways in profile       | 侧身站立
+standing with back turned          | 背对镜头站立
+standing on tiptoe                 | 踮脚站立
+standing with one arm raised       | 单手举起站姿
+standing leaning slightly forward  | 微微前倾站立
+
+[坐姿]
+sitting on a chair                 | 坐在椅子上
+sitting on a chair with knees together | 并膝坐椅上
+sitting sideways on a chair        | 侧身坐椅上
+sitting on a sofa                  | 坐在沙发上
+slouching back into a sofa         | 慵懒陷进沙发
+sitting cross-legged on the floor  | 盘腿坐地
+sitting on the floor with legs to one side | 地上侧坐
+sitting on the floor hugging knees | 抱膝坐地
+sitting on steps                   | 坐在台阶上
+sitting on the edge of a bed       | 坐在床沿
+sitting on a railing               | 坐在栏杆上
+sitting on a desk                  | 坐在桌子上
+straddling a chair backwards       | 跨坐椅子上
+sitting with legs stretched out forward | 伸腿坐着
+sitting with one knee drawn up     | 单膝立起坐姿
+sitting on the ground leaning back on both hands | 双手后撑坐地
+perched on a high stool            | 坐高脚凳上
+
+[跪与蹲]
+kneeling on one knee               | 单膝跪地
+kneeling on both knees             | 双膝跪地
+kneeling in seiza position         | 日式正坐 | @note=小腿贴地臀坐脚踝
+sitting on the floor with legs folded to both sides | 鸭子坐
+squatting fully with heels down    | 全蹲
+half squatting                     | 半蹲
+crouching low to the ground        | 低身蜷蹲
+squatting on the balls of the feet | 前脚掌蹲
+squatting with arms resting on knees | 蹲着手搭膝
+kneeling and leaning forward on both hands | 跪撑前倾
+kneeling upright with hands on thighs | 跪姿手扶腿
+
+[卧姿]
+lying on the back                  | 仰卧
+lying face down                    | 俯卧
+lying on one side                  | 侧卧
+lying on the stomach propping up the chin | 趴着托腮
+curled up in a fetal position      | 蜷成一团
+lying flat and stretching out      | 伸展躺平
+lying on the back with knees bent  | 仰卧屈膝
+lying on the side with one arm under the head | 侧卧枕臂
+lying on the back with arms above the head | 仰卧举臂过头
+lying on the stomach with legs kicked up | 趴着翘小腿
+lying across a bed sideways        | 横躺床上
+sprawled on the floor              | 大字躺地
+
+[依靠]
+leaning against a wall             | 靠墙站着
+sitting on the floor with the back against a wall | 靠墙坐地
+leaning on a railing               | 倚着栏杆
+leaning forward onto a desk        | 趴伏桌上
+leaning against a car door         | 靠着车门
+leaning back against a tree trunk  | 背靠树干
+sitting propped against a cushion  | 靠着垫子坐
+leaning on a windowsill            | 倚着窗台
+leaning sideways against a doorframe | 侧身靠门框
+resting elbows on a balcony rail   | 双肘搭栏杆
+
+[行走与奔跑]
+walking slowly                     | 缓步行走
+walking with long strides          | 大步行走
+walking and looking back over the shoulder | 回头走
+running forward                    | 向前奔跑
+sprinting at full speed            | 全力冲刺
+jogging lightly                    | 轻快小跑
+tiptoeing quietly                  | 轻手轻脚走
+wading through shallow water       | 涉水行走
+walking up a flight of stairs      | 拾级而上
+walking confidently down a runway  | 走秀台步
+walking against strong wind        | 逆风前行
+marching with knees lifted high    | 正步高抬腿
+
+[跳跃腾空]
+jumping into the air               | 起跳腾空
+mid-air with knees tucked          | 空中屈膝
+landing softly with bent knees     | 落地缓冲
+leaping with both arms spread wide | 张臂跃起
+mid-air backflip                   | 空中后翻
+jumping forward with one leg extended | 前跃伸腿
+hopping on one foot                | 单脚跳
+crouching low ready to leap        | 蓄力待跃
+jumping with heels kicked back     | 跳起后勾腿
+suspended in mid-air weightlessly  | 失重悬浮
+
+[舞蹈与伸展]
+ballet arabesque pose              | 芭蕾阿拉贝斯克 | @note=单腿站另一腿后抬
+spinning in a pirouette            | 旋转足尖
+arching the back into a backbend   | 下腰后弯
+deep lunge stretch                 | 弓步伸展
+yoga tree pose on one leg          | 瑜伽树式
+side body stretch with one arm overhead | 体侧拉伸
+reaching both arms up in a stretch | 双臂上举伸展
+standing forward bend touching the toes | 站立前屈摸脚
+doing the splits on the floor      | 一字劈叉
+ballet plie with knees turned out  | 芭蕾蹲式
+modern dance pose with a curved torso | 现代舞造型
+twisting the torso to look behind  | 转体回望
+
+[战斗动作]
+fighting stance with fists raised  | 格斗预备架势
+throwing a straight punch          | 直拳出击
+delivering a high kick             | 高位踢腿
+blocking with a raised forearm     | 抬臂格挡
+ducking low to dodge               | 俯身闪避
+drawing a sword in a ready stance  | 持剑起势
+two-handed sword overhead swing    | 双手举剑劈砍
+holding a bow drawn and aimed      | 拉弓瞄准
+charging forward with a spear      | 持枪突进
+crouching guard with both arms up  | 低架防守
+
+[日常动作]
+reaching out for something on a high shelf | 伸手取高处物
+turning around and waving          | 回身招手
+crouching down to tie shoelaces    | 蹲下系鞋带
+walking while holding an umbrella  | 撑伞行走
+sitting hugging the knees while reading a book | 抱膝坐着看书
+holding a phone up to take a selfie | 举手机自拍
+carrying a paper bag in one arm    | 单手抱纸袋
+stretching after waking up         | 睡醒伸懒腰
+leaning down to pet a small animal | 弯身抚摸小动物
+picking something up from the ground | 弯腰拾物
+drinking from a mug with both hands | 双手捧杯喝水
+checking a wristwatch              | 看手表
+pointing forward with one hand     | 单手前指

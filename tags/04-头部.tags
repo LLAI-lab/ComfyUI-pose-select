@@ -1,0 +1,54 @@
+# 本文件只收「头颈脸的朝向」与「视线/眼睛开合」这一维：头转向哪边、抬头低头、歪头依靠、看哪里、睁眼闭眼。
+# 不收表情与情绪（笑、怒、脸红等由用户另写），不收全身姿态、手臂腿部动作，也不收发型发色、服装与场景。
+# 与「姿态」「手臂」「腿部」等其它维度的词条拼接使用，每条只描述头部局部朝向，不构成完整句子。
+@class=head
+
+[头部朝向]
+head facing the viewer             | 正脸朝镜头
+head at a three-quarter angle      | 四分之三侧脸
+head in full profile               | 纯侧脸
+head turned to the side            | 侧过头
+head turned slightly aside         | 头微微转开
+head turned back over the shoulder | 回头过肩
+head facing away from the viewer   | 头背对镜头
+chin turned toward the shoulder    | 下巴转向肩膀
+head facing left                   | 头朝左侧
+head facing right                  | 头朝右侧
+head turned three-quarters away    | 四分之三背面 | @note=侧背面 只露一点侧脸
+
+[视线方向]
+looking at the viewer              | 看镜头
+looking straight ahead             | 目视正前方
+gazing into the distance           | 目光望向远处
+looking off to the side            | 看向侧面
+eyes cast downward                 | 垂眼看下
+looking upward                     | 抬眼向上看
+glancing out of the corner of the eye | 余光瞥视
+looking past the viewer            | 目光越过镜头
+looking down at something in the hands | 看着手里的东西
+eyes closed                        | 闭眼
+eyes half closed                   | 半睁着眼
+eyes unfocused and drifting        | 眼神游离失焦
+one eye closed                     | 单眼闭起
+
+[低头与仰头]
+head lowered                       | 低头
+head bowed slightly                | 微微垂头
+face lifted upward                 | 抬头仰望
+chin raised high                   | 下巴抬高
+head tilted far back               | 头后仰
+looking down from a high angle     | 俯视下方 | @note=头随之压低 不只是眼睛向下
+chin tucked in                     | 下巴内收
+head held level                    | 头部平视
+head dipped forward                | 头向前倾
+
+[头部动作]
+head tilted to one side            | 歪头
+head resting on the shoulder       | 头靠肩上
+head resting on the arm            | 头枕手臂
+neck stretched forward             | 脖子前探
+head pulled down between the shoulders | 缩脖子
+head flicked back sharply          | 甩头
+head pressed against the wall      | 头贴墙面
+head leaning back on the chair     | 头靠椅背
+head resting on a table            | 头趴桌上

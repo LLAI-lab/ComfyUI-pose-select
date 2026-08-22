@@ -1,0 +1,73 @@
+# 本文件只收「手臂与手部」这一维：手臂的摆放方向、手放在身体何处、双手之间的互动、
+# 明确的手势，以及托举/持物的手部动作。不收全身姿态、腿部、头部朝向、表情、服装与场景，
+# 也不收裸露、性暗示或抚摸身体的动作；条目需能与其它维度的词自由拼接。
+@class=arms
+
+[手臂位置]
+arms hanging naturally             | 双臂自然下垂
+arms crossed over chest            | 抱臂
+both hands behind back             | 双手背后
+both arms raised overhead          | 双臂举过头顶
+one arm raised high                | 单臂上举
+both arms spread wide open         | 双臂张开
+arms stretched forward             | 手臂前伸
+one hand propped on the ground     | 单手撑地
+arms resting on a railing          | 手臂搭栏杆
+one arm bent across the waist      | 一臂横在腰前
+arms loose and slightly bent       | 手臂微屈放松
+one arm reaching up to the side    | 单臂侧向上伸
+arms hanging behind the body       | 双臂垂在身后
+
+[手放身上]
+hands in pockets                   | 双手插兜
+one hand on the hip                | 单手扶腰
+both hands on the hips             | 双手扶腰
+hands resting on the knees         | 手放膝上
+hands folded in front of the belly | 双手交叠腹前
+one hand behind the neck           | 一手扶颈后
+hand resting under the chin        | 手托下巴
+one hand on the forehead           | 手扶额头
+one forearm across the chest       | 手挡在胸前
+one hand on the shoulder           | 手搭肩膀
+hand covering the mouth            | 手掩嘴
+one hand touching the cheek        | 手贴脸颊
+
+[双手互动]
+fingers interlocked together       | 十指交扣
+palms pressed together in prayer   | 双手合拢祈祷
+both hands cupped in front         | 双手捧在面前
+fists pressed against each other   | 握拳互抵
+fingertips forming a heart shape   | 双手比心
+clapping hands                     | 拍手
+both hands braced on the knees     | 双手撑膝
+one hand gripping the opposite wrist behind the back | 身后握腕
+hands clasped in front of the chest | 双手交握胸前
+rubbing the hands together         | 双手互搓
+
+[手势]
+waving one hand                    | 挥手
+making a v sign with two fingers   | 比 V 手势
+thumbs up with one hand            | 竖大拇指
+pointing forward with the index finger | 食指指向前方
+beckoning with one hand            | 招手示意
+saluting with one hand             | 敬礼
+one fist wrapped in the other palm | 抱拳 | @note=中式抱拳礼
+making an ok sign with the fingers | OK 手势
+open palm raised to signal stop    | 伸掌示停
+making a finger heart with one hand | 单手比心
+blowing a kiss from the fingertips | 飞吻手势
+one finger pressed to the lips     | 食指抵唇
+fingers crossed for luck           | 交叉手指
+pinching the fingers together      | 捏起手指
+
+[托举与持物]
+both hands holding a cup           | 双手捧杯
+one hand lifting an object high    | 单手举高物品
+holding something close to the chest | 怀抱物品
+carrying a bag in one hand         | 单手拎袋
+holding up an umbrella             | 举伞
+one hand touching the hat brim     | 扶帽檐
+both palms holding an invisible object | 双手托空物 | @note=只出手势不出物体
+one hand raised to shade the eyes  | 举手遮光
+holding a fan in one hand          | 单手持扇
+one hand resting on a cane         | 手扶手杖

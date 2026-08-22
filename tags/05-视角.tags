@@ -1,0 +1,47 @@
+# 本文件只收「镜头怎么拍」：取景范围、机位角度、人物相对镜头的朝向、构图方式。
+# 不收人体姿态、手臂腿部头部动作，也不收镜头型号、光圈、胶片、画质与风格词。
+# 条目通常拼在 prompt 最前面，与姿态/手臂/腿部/头部各维组合使用。
+@class=view
+
+[取景范围]
+full body shot                     | 全身
+cowboy shot                        | 七分身 | @note=膝盖以上
+upper body shot                    | 半身
+bust shot                          | 胸像
+close-up portrait                  | 大头特写
+extreme close-up of face           | 脸部大特写
+wide shot with environment         | 含环境远景
+extreme wide shot with tiny figure | 极远景小人
+close-up of hands                  | 手部特写
+
+[镜头角度]
+eye level view                     | 平视
+from above                         | 俯拍
+from below                         | 仰拍
+high angle looking down            | 大俯视
+low angle from the ground          | 贴地仰拍
+top-down overhead view             | 垂直俯拍
+dutch angle tilted view            | 荷兰角 | @note=画面整体倾斜
+slightly high angle                | 微俯
+over the shoulder view             | 过肩视角
+first person point of view         | 第一人称视角
+
+[身体朝向]
+facing the camera                  | 正面朝镜头
+three quarter view                 | 四分之三侧身
+full profile view                  | 完全侧身
+back to the camera                 | 背对镜头
+back turned looking over shoulder  | 背对回头
+turned away showing slight profile | 侧身微露脸
+torso twisted toward the camera    | 上身扭转朝镜头
+standing at an angle to the camera | 斜对镜头
+facing forward with one shoulder tucked in | 正面略收一肩
+
+[构图机位]
+centered composition               | 居中构图
+off-center rule of thirds          | 三分法偏侧
+looming close-up from very near    | 压迫感特写
+pulled back with lots of negative space | 大量留白
+framed through foreground elements | 前景框景
+mirror reflection view             | 镜子反射视角
+backlit silhouette                 | 逆光剪影

@@ -1,0 +1,69 @@
+# 腿与脚维度：只描写双腿、膝、脚踝与脚的姿势，包括站/坐/卧的腿型、抬腿迈步、跪与盘腿。
+# 不收服装（袜鞋裙长）、不收表情身材场景，也不收上半身姿态与手臂动作——那些由其它维度的词库负责。
+# 与「姿态」「手臂」「头部」等文件拼接使用，故每条都写成可独立成立的腿部短语。
+@class=legs
+
+[立姿腿型]
+legs together                      | 双腿并拢
+legs shoulder width apart          | 双腿与肩同宽
+weight on one leg                  | 单腿承重
+legs crossed while standing        | 双腿交叉站
+toes pointed outward               | 脚尖外八
+toes turned inward                 | 脚尖内八
+one toe touching the ground        | 一脚脚尖点地
+standing on tiptoes                | 踮起脚尖
+weight shifted back onto one leg   | 重心后靠一腿
+knees slightly bent                | 膝盖微屈
+feet planted wide apart            | 双脚宽踏站立
+one foot placed ahead of the other | 一脚前一脚后
+
+[坐姿腿型]
+legs angled to one side            | 双腿并拢侧放
+one leg crossed over the other     | 翘腿
+ankles crossed                     | 脚踝交叉
+knees hugged to the chest          | 双膝抱起
+one leg straight and one leg bent  | 一腿伸直一腿弯
+both feet planted on the floor     | 双脚踩地
+legs dangling over the edge        | 双腿垂下悬空
+feet tucked under the body         | 双脚压在身下
+one ankle resting on the opposite knee | 单脚踝搭膝上
+knees pressed together             | 双膝紧靠
+legs stretched out in front        | 双腿前伸
+one leg tucked under the other leg | 一腿盘压另一腿 | @note=坐姿单腿盘压 不是跪坐
+
+[卧姿腿型]
+legs straight while lying down     | 双腿伸直躺平
+knees bent with feet resting flat  | 屈膝双脚踩平
+top leg drawn forward              | 上腿向前搭
+legs curled into a z shape         | 蜷腿成 z 形 | @note=小腿向后折的侧卧腿形
+lower legs raised while prone      | 俯卧小腿翘起
+ankles crossed in the air          | 脚踝空中交叠
+knees drawn up toward the chest    | 双膝向胸收起
+one knee bent to the side          | 单膝侧弯
+legs relaxed and loose             | 双腿放松舒展
+legs stacked one on top of the other | 双腿上下叠放
+
+[抬腿与迈步]
+taking a step forward              | 前迈一步
+taking a wide stride               | 跨大步
+one knee lifted up                 | 单膝提起
+kicking forward                    | 前踢腿
+one leg lifted to the side         | 侧抬腿
+one leg swung backward             | 后摆腿
+stepping up onto a step            | 上台阶
+one heel hooked back               | 单腿后勾
+one leg lifted high onto a railing | 腿高抬上栏杆
+walking with a light step          | 轻快走步
+mid stride with the back heel raised | 迈步后脚跟离地
+
+[跪与盘腿]
+kneeling on one knee               | 单膝跪地
+kneeling on both knees             | 双膝跪地
+sitting cross legged               | 盘腿而坐
+legs folded in lotus position      | 莲花坐
+kneeling with hips resting on the heels | 日式正坐
+kneeling with the feet splayed outward | 跪坐双脚外撇 | @note=即鸭子坐
+half kneeling lunge                | 半跪弓步
+kneeling with the thighs upright   | 直立高跪
+one leg folded and one knee raised | 盘一腿立一膝
+sitting on the heels with toes curled under | 跪坐脚尖蜷起
